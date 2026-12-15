@@ -30,7 +30,7 @@
 
 ### 1.1 下载代码到本地
 ```bash
-git clone <仓库地址>
+git clone https://github.com/viola4413/maiya-app-py.git
 cd maiya-app-py
 ```
 * **这一步在干什么**：把 GitHub 上的项目代码下载到你的电脑，并进入项目文件夹。
